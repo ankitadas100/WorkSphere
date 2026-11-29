@@ -17,7 +17,11 @@ function QuickActions(){
         <h3>Manage Attendance</h3>
         <p>Track employee attendance</p>
     </div>
-
+ <div className="action-card">
+        <ChartColumn className="action-icon" />
+        <h3>View Reports</h3>
+        <p>Check organization reports</p>
+    </div>
     </div>
 
         </div>
