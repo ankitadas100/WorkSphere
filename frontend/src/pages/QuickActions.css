@@ -10,3 +10,14 @@
     border-radius: 12px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
+.quick-actions h2 {
+    font-size: 20px;
+    color: #17243a;
+    margin-bottom: 8px;
+}
+
+.quick-actions > p {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 25px;
+}
