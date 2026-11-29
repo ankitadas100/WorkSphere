@@ -21,3 +21,16 @@
     color: #64748b;
     margin-bottom: 25px;
 }
+.action-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.action-card {
+    padding: 22px;
+    border: 1px solid #e5eaf1;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
