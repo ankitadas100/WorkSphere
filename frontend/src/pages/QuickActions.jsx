@@ -1,4 +1,5 @@
 import "./QuickActions.css"
+import { UserPlus, CalendarCheck, ChartColumn } from "lucide-react";
 function QuickActions(){
     return (<>
      <div className="quick-actions">
