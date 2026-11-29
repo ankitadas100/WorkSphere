@@ -2,3 +2,11 @@
     margin:0px;
     padding: 0px;
 }
+.quick-actions {
+    background: #ffffff;
+    padding: 25px;
+    margin-top: 30px;
+    border: 1px solid #e5eaf1;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
