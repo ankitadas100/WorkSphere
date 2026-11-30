@@ -1,5 +1,6 @@
 import EmployeeCharts from "./EmployeeCharts";
 import RecentEmployees from "./RecentEmployees";
+import QuickActions from "./QuickActions";
 import "./Dashboard.css"
 import {
   Users,
@@ -35,6 +36,7 @@ function Dashboard(){
         </div>
          <EmployeeCharts />
          <RecentEmployees />
+         <QuickActions />
 
     </div>
 
