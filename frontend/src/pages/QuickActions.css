@@ -50,3 +50,7 @@
     color: #17243a;
     margin-bottom: 8px;
 }
+.action-card p {
+    font-size: 12px;
+    color: #64748b;
+}
