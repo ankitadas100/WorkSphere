@@ -5,6 +5,7 @@ import Sidebar from "./Component/Sidebar";
 import Dashboard from "./pages/Dashboard";
 import EmployeeCharts from "./pages/EmployeeCharts";
 import RecentEmployees from "./pages/RecentEmployees";
+import Employees from "./pages/Employees";
 import "./App.css";
 
 function App() {
@@ -25,6 +26,7 @@ function App() {
             <Route path="/" element={<Dashboard />} />
             <Route path="EmployeeCharts" element={< EmployeeCharts />}/>
             <Route path="RecentEmployees" element={<RecentEmployees/>} />
+            <Route path="/employees" element={<Employees />} />
           </Routes>
         </main>
 
