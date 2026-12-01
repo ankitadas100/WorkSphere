@@ -10,6 +10,10 @@ function Employees(){
             <div className="directory-top">
                 <h1 className="directory-head">Employee Directory</h1>
                 <p className="directory-para">View and manage all your employees</p>
+                <button className="add-employee-btn">
+                    + Add Employee
+                </button>
+
             </div>
         </div>
     </div>
