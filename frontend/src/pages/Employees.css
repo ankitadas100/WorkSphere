@@ -10,3 +10,9 @@
 .employees-header {
     margin-bottom: 30px;
 }
+.employees-head{
+    font-size: 26px;
+    font-weight: 600;
+    color: #17243a;
+    margin-bottom: 8px;
+}
