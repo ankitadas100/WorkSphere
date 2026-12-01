@@ -7,7 +7,9 @@ function Employees(){
             <p className="employees-para">Manage and monitor your organization employees.</p>
         </div>
         <div className="employee-directory">
-            
+            <div className="directory-top">
+                <h1 className="directory-head">Employee Directory</h1>
+            </div>
         </div>
     </div>
     </>)
