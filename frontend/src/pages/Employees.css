@@ -58,6 +58,9 @@
 .add-employee-btn:hover {
     background: #1d4ed8;
 }
+.employee-search {
+    margin-top: 25px;
+}
 @media (max-width: 600px) {
     .employees-header h1 {
         font-size: 22px;
