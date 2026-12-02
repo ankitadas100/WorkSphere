@@ -13,6 +13,12 @@ function Employees(){
                 <button className="add-employee-btn">
                     + Add Employee
                 </button>
+                <div className="employee-search">
+    <input
+        type="text"
+        placeholder="Search employees by name or ID..."
+    />
+</div>
 
             </div>
         </div>
