@@ -59,6 +59,8 @@ function Employees() {
                             <th>Name</th>
                             <th>Email</th>
                             <th>Department</th>
+                            <th>status</th>
+                            <th>Action</th>
                         </tr>
                     </thead>
                 </div>
