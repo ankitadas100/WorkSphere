@@ -15,6 +15,13 @@ function Employees(){
         email: "priya@gmail.com",
         status: "Active"
         },
+         {
+        id: "EMP003",
+        name: "Arjun Roy",
+        department: "Finance",
+        email: "arjun@gmail.com",
+        status: "On Leave"
+    },
     ]
     return(<>
     <div className="employees-page">
