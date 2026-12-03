@@ -1,58 +1,62 @@
 import "./Employees.jsx"
-function Employees(){
-    const Employees=[
+function Employees() {
+    const Employees = [
         {
-              id: "EMP001",
-        name: "Rahul Sharma",
-        department: "IT",
-        email: "rahul@gmail.com",
-        status: "Active"
+            id: "EMP001",
+            name: "Rahul Sharma",
+            department: "IT",
+            email: "rahul@gmail.com",
+            status: "Active"
         },
         {
-             id: "EMP002",
-        name: "Priya Das",
-        department: "HR",
-        email: "priya@gmail.com",
-        status: "Active"
+            id: "EMP002",
+            name: "Priya Das",
+            department: "HR",
+            email: "priya@gmail.com",
+            status: "Active"
         },
-         {
-        id: "EMP003",
-        name: "Arjun Roy",
-        department: "Finance",
-        email: "arjun@gmail.com",
-        status: "On Leave"
-    },
-     {
-        id: "EMP004",
-        name: "Sneha Paul",
-        department: "Marketing",
-        email: "sneha@gmail.com",
-        status: "Active"
-    }
+        {
+            id: "EMP003",
+            name: "Arjun Roy",
+            department: "Finance",
+            email: "arjun@gmail.com",
+            status: "On Leave"
+        },
+        {
+            id: "EMP004",
+            name: "Sneha Paul",
+            department: "Marketing",
+            email: "sneha@gmail.com",
+            status: "Active"
+        }
     ]
-    return(<>
-    <div className="employees-page">
-        <div className="employees-header">
-            <h1 className="employees-head">Employee Management</h1>
-            <p className="employees-para">Manage and monitor your organization employees.</p>
-        </div>
-        <div className="employee-directory">
-            <div className="directory-top">
-                <h1 className="directory-head">Employee Directory</h1>
-                <p className="directory-para">View and manage all your employees</p>
-                <button className="add-employee-btn">
-                    + Add Employee
-                </button>
-                <div className="employee-search">
-    <input
-        type="text"
-        placeholder="Search employees by name or ID..."
-    />
-</div>
+    return (<>
+        <div className="employees-page">
+            <div className="employees-header">
+                <h1 className="employees-head">Employee Management</h1>
+                <p className="employees-para">Manage and monitor your organization employees.</p>
+            </div>
+            <div className="employee-directory">
+                <div className="directory-top">
+                    <h1 className="directory-head">Employee Directory</h1>
+                    <p className="directory-para">View and manage all your employees</p>
+                    <button className="add-employee-btn">
+                        + Add Employee
+                    </button>
+                    <div className="employee-search">
+                        <input
+                            type="text"
+                            placeholder="Search employees by name or ID..."
+                        />
+                    </div>
+
+                </div>
+               <div className="employee-table-container">
+                
+               </div>
 
             </div>
         </div>
-    </div>
     </>)
 }
 export default Employees;
