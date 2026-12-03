@@ -1,5 +1,14 @@
 import "./Employees.jsx"
 function Employees(){
+    const Employees=[
+        {
+              id: "EMP001",
+        name: "Rahul Sharma",
+        department: "IT",
+        email: "rahul@gmail.com",
+        status: "Active"
+        },
+    ]
     return(<>
     <div className="employees-page">
         <div className="employees-header">
