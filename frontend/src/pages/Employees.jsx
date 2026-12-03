@@ -55,9 +55,8 @@ function Employees() {
                 <div className="employees-table">
                     <thead>
                         <tr>
-                            <th>
-                                
-                            </th>
+                            <th>Employee ID</th>
+                            <th>Name</th>
                         </tr>
                     </thead>
                 </div>
