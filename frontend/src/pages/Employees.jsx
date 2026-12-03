@@ -53,7 +53,9 @@ function Employees() {
                 </div>
                <div className="employee-table-container">
                 <div className="employees-table">
-                    
+                    <thead>
+                        
+                    </thead>
                 </div>
                </div>
 
