@@ -51,23 +51,40 @@ function Employees() {
                     </div>
 
                 </div>
-               <div className="employee-table-container">
-                <div className="employees-table">
-                    <thead>
-                        <tr>
-                            <th>Employee ID</th>
-                            <th>Name</th>
-                            <th>Email</th>
-                            <th>Department</th>
-                            <th>status</th>
-                            <th>Action</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        
-                    </tbody>
+                <div className="employee-table-container">
+                    <div className="employees-table">
+                        <thead>
+                            <tr>
+                                <th>Employee ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Department</th>
+                                <th>status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {employees.map((employee) => (
+                <tr key={employee.id}>
+                    <td>{employee.id}</td>
+                    <td>{employee.name}</td>
+                    <td>{employee.department}</td>
+                    <td>{employee.email}</td>
+
+                    <td>
+                        <span className={`employee-status ${employee.status === "Active" ? "status-active" : "status-leave"}`}>
+                            {employee.status}
+                        </span>
+                    </td>
+
+                    <td>
+                        <button className="view-btn">View</button>
+                    </td>
+                </tr>
+            ))}
+                        </tbody>
+                    </div>
                 </div>
-               </div>
 
             </div>
         </div>
