@@ -91,6 +91,13 @@
 .employees-table thead {
     background: #f5f7fb;
 }
+.employees-table th {
+    padding: 15px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
 @media (max-width: 600px) {
     .employees-header h1 {
         font-size: 22px;
