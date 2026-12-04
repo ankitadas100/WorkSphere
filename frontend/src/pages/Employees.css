@@ -82,6 +82,12 @@
     margin-top: 25px;
     overflow-x: auto;
 }
+.employees-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    text-align: left;
+}
 @media (max-width: 600px) {
     .employees-header h1 {
         font-size: 22px;
