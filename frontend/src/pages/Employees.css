@@ -98,6 +98,13 @@
     font-weight: 600;
     white-space: nowrap;
 }
+.employees-table td {
+    padding: 16px 15px;
+    color: #334155;
+    font-size: 13px;
+    border-bottom: 1px solid #e5eaf1;
+    white-space: nowrap;
+}
 @media (max-width: 600px) {
     .employees-header h1 {
         font-size: 22px;
