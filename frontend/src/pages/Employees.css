@@ -88,6 +88,9 @@
     border-collapse: collapse;
     text-align: left;
 }
+.employees-table thead {
+    background: #f5f7fb;
+}
 @media (max-width: 600px) {
     .employees-header h1 {
         font-size: 22px;
