@@ -1,5 +1,5 @@
 import "./Employees.jsx"
-import {useState} from "react";
+import { useState } from "react";
 function Employees() {
     const Employees = [
         {
@@ -33,11 +33,11 @@ function Employees() {
     ]
     const [search, setSearch] = useState("");
     const filteredEmployees = employees.filter((employee) => {
-    return (
-        employee.name.toLowerCase().includes(search.toLowerCase()) ||
-        employee.id.toLowerCase().includes(search.toLowerCase())
-    );
-});
+        return (
+            employee.name.toLowerCase().includes(search.toLowerCase()) ||
+            employee.id.toLowerCase().includes(search.toLowerCase())
+        );
+    });
     return (<>
         <div className="employees-page">
             <div className="employees-header">
@@ -55,6 +55,8 @@ function Employees() {
                         <input
                             type="text"
                             placeholder="Search employees by name or ID..."
+                            value={search}
+                            onChange={(e) => setSearch(e.target.value)}
                         />
                     </div>
 
