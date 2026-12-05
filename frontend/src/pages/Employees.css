@@ -134,6 +134,9 @@
     cursor: pointer;
     transition: 0.3s ease;
 }
+.view-btn:hover {
+    background: #dbeafe;
+}
 @media (max-width: 600px) {
     .employees-header h1 {
         font-size: 22px;
