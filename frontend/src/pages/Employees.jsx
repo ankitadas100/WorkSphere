@@ -32,6 +32,12 @@ function Employees() {
         }
     ]
     const [search, setSearch] = useState("");
+    const filteredEmployees = employees.filter((employee) => {
+    return (
+        employee.name.toLowerCase().includes(search.toLowerCase()) ||
+        employee.id.toLowerCase().includes(search.toLowerCase())
+    );
+});
     return (<>
         <div className="employees-page">
             <div className="employees-header">
