@@ -31,6 +31,7 @@ function Employees() {
             status: "Active"
         }
     ]
+    const [search, setSearch] = useState("");
     return (<>
         <div className="employees-page">
             <div className="employees-header">
