@@ -10,8 +10,12 @@ return(<>
             <input type="text" placeholder="enter employee id" />
         </div>
         <div className="form-group">
-            <label>Employee Name </label>
+            <label>Full  Name </label>
             <input type="text" placeholder="enter employee name " />
+        </div>
+        <div className="form-group">
+            <label>Department</label>
+            <input type="text" placeholder="enter your department" />
         </div>
     </form>
 </div>
