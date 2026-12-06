@@ -17,6 +17,10 @@ return(<>
             <label>Department</label>
             <input type="text" placeholder="enter your department" />
         </div>
+        <div className="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="enter your email" />
+        </div>
     </form>
 </div>
 
