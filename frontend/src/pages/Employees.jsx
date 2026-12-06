@@ -38,6 +38,13 @@ function Employees() {
             employee.id.toLowerCase().includes(search.toLowerCase())
         );
     });
+    {
+        filteredEmployees.length === 0 && (
+            <tr>
+                <td colSpan="6">No employees found</td>
+            </tr>
+        )
+    }
     return (<>
         <div className="employees-page">
             <div className="employees-header">
@@ -74,7 +81,7 @@ function Employees() {
                             </tr>
                         </thead>
                         <tbody>
-                            {employees.map((employee) => (
+                            {filteredEmployees.map((employee) => (
                                 <tr key={employee.id}>
                                     <td>{employee.id}</td>
                                     <td>{employee.name}</td>
