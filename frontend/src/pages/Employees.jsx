@@ -1,7 +1,7 @@
-import "./Employees.jsx"
+import "./Employees.css"
 import { useState } from "react";
 function Employees() {
-    const Employees = [
+    const employees = [
         {
             id: "EMP001",
             name: "Rahul Sharma",
