@@ -21,6 +21,13 @@ return(<>
             <label>Email</label>
             <input type="email" placeholder="enter your email" />
         </div>
+        <div className="form-group">
+            <label> status</label>
+             <select>
+                        <option value="Active">Active</option>
+                        <option value="On Leave">On Leave</option>
+                    </select>
+        </div>
     </form>
 </div>
 
