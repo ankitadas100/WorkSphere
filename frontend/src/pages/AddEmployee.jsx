@@ -7,6 +7,11 @@ return(<>
     <form  className="employee-form">
         <div className="form-group">
             <label>Employee ID</label>
+            <input type="text" placeholder="enter employee id" />
+        </div>
+        <div className="form-group">
+            <label>Employee Name </label>
+            <input type="text" placeholder="enter employee name " />
         </div>
     </form>
 </div>
