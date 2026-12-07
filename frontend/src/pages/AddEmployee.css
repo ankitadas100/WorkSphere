@@ -7,3 +7,8 @@
     padding: 5px;
     box-sizing: border-box;
 }
+.add-employee-header{
+     font-size: 26px;
+    color: #17243a;
+    margin-bottom: 8px;
+}
