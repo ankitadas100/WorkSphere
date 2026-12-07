@@ -48,3 +48,13 @@
 .form-group select:focus {
     border-color: #3b82f6;
 }
+.save-employee-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
