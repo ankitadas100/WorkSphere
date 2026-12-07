@@ -44,3 +44,7 @@
     font-size: 14px;
     outline: none;
 }
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #3b82f6;
+}
