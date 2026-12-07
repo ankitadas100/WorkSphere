@@ -58,3 +58,6 @@
     font-size: 14px;
     font-weight: 600;
 }
+.save-employee-btn:hover {
+    background: #1d4ed8;
+}
