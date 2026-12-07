@@ -30,3 +30,9 @@
     flex-direction: column;
     margin-bottom: 20px;
 }
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 8px;
+}
