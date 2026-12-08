@@ -25,7 +25,7 @@ function AddEmployee() {
         <div className="add-employee-page">
             <h1 className="add-employee-header">Add New Employee</h1>
             <p className="add-employee-para">Enter employee details below.</p>
-            <form className="employee-form">
+            <form className="employee-form" onSubmit={handleSubmit}>
                 <div className="form-group">
                     <label>Employee ID</label>
                     <input
