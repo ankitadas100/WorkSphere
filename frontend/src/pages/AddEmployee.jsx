@@ -1,12 +1,12 @@
 import "./AddEmployee.css"
 import { useState } from "react";
 function AddEmployee() {
-    const[Employee,setEmployee]=useState({
-        id:" ",
-        name:" ",
-        email:" ",
-        Department:" ",
-        status:"Active"
+    const [Employee, setEmployee] = useState({
+        id: " ",
+        name: " ",
+        email: " ",
+        Department: " ",
+        status: "Active"
     })
     return (<>
         <div className="add-employee-page">
@@ -15,7 +15,14 @@ function AddEmployee() {
             <form className="employee-form">
                 <div className="form-group">
                     <label>Employee ID</label>
-                    <input type="text" placeholder="enter employee id" />
+                    <input
+                        type="text"
+                        placeholder="Enter employee ID"
+                        value={Employee.id}
+                        onChange={(e) =>
+                            setEmployee({ ... Employeemployee, id: e.target.value })
+                        }
+                    />
                 </div>
                 <div className="form-group">
                     <label>Full  Name </label>
