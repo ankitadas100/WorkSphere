@@ -1,5 +1,13 @@
 import "./AddEmployee.css"
+import { useState } from "react";
 function AddEmployee() {
+    const[Employee,setEmployee]=useState({
+        id:" ",
+        name:" ",
+        email:" ",
+        Department:" ",
+        status:"Active"
+    })
     return (<>
         <div className="add-employee-page">
             <h1 className="add-employee-header">Add New Employee</h1>
