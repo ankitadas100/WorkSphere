@@ -8,6 +8,19 @@ function AddEmployee() {
         Department: " ",
         status: "Active"
     })
+    const handleSubmit = (e) => {
+        e.preventDefault();
+        console.log("New Employee:", employee);
+
+        alert("Employee added successfully!");
+        setEmployee({
+            id: "",
+            name: "",
+            department: "",
+            email: "",
+            status: "Active"
+        });
+    }
     return (<>
         <div className="add-employee-page">
             <h1 className="add-employee-header">Add New Employee</h1>
@@ -20,7 +33,7 @@ function AddEmployee() {
                         placeholder="Enter employee ID"
                         value={Employee.id}
                         onChange={(e) =>
-                            setEmployee({ ... Employeemployee, id: e.target.value })
+                            setEmployee({ ...Employeemployee, id: e.target.value })
                         }
                     />
                 </div>
