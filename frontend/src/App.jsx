@@ -10,6 +10,16 @@ import AddEmployee from "./pages/AddEmployee";
 import "./App.css";
 
 function App() {
+  const [Employee,setEmployee]=useState([
+    {
+     id: "EMP001",
+        name: "Rahul Sharma",
+        department: "IT",
+        email: "rahul@gmail.com",
+        status: "Active"
+  }
+
+  ])
   return (
     <div className="app-container">
 
