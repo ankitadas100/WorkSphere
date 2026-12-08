@@ -54,12 +54,23 @@ function App() {
 
         
         <main className="page-content">
-          <Routes>
-            <Route path="/" element={<Dashboard />} />
-            {/* <Route path="EmployeeCharts" element={< EmployeeCharts />}/>
-            <Route path="RecentEmployees" element={<RecentEmployees/>} /> */}
-            <Route path="/employees" element={<Employees />} />
-          </Routes>
+         <Routes>
+    <Route path="/" element={<Dashboard />} />
+
+    <Route
+        path="/employees"
+        element={<Employees employees={Employee} />}
+    />
+
+    <Route
+        path="/add-employee"
+        element={
+            <AddEmployee
+                setEmployee={setEmployee}
+            />
+        }
+    />
+</Routes>
         </main>
 
       </div>
