@@ -17,6 +17,13 @@ function App() {
         department: "IT",
         email: "rahul@gmail.com",
         status: "Active"
+  },
+  {
+     id: "EMP002",
+        name: "Priya Das",
+        department: "HR",
+        email: "priya@gmail.com",
+        status: "Active"
   }
 
   ])
