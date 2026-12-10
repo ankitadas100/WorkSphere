@@ -10,7 +10,7 @@ import AddEmployee from "./pages/AddEmployee";
 import "./App.css";
 
 function App() {
-  const [Employee,setEmployee]=useState([
+ const [employees, setEmployees] = useState([
     {
      id: "EMP001",
         name: "Rahul Sharma",
@@ -59,17 +59,13 @@ function App() {
 
     <Route
         path="/employees"
-        element={<Employees employees={Employee} />}
+       element={<Employees employees={employees} />}
     />
 
     <Route
-        path="/add-employee"
-        element={
-            <AddEmployee
-                setEmployee={setEmployee}
-            />
-        }
-    />
+    path="/add-employee"
+    element={<AddEmployee setEmployees={setEmployees} />}
+/>
 </Routes>
         </main>
 
