@@ -67,7 +67,12 @@ function AddEmployee({ setEmployees}) {
                 </div>
                 <div className="form-group">
                     <label>Email</label>
-                    <input type="email" placeholder="enter your email" />
+                    <input type="email" 
+                    placeholder="enter your email"
+                    value={employee.email} 
+                    onChange={(e)=>{
+                        setEmployee({...employee,email:e.target.value})
+                    }}/>
                 </div>
                 <div className="form-group">
                     <label> status</label>
