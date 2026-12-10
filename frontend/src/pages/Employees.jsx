@@ -1,6 +1,7 @@
 import "./Employees.css"
 import { useState } from "react";
-function Employees() {
+import { useNavigate } from "react-router-dom";
+function Employees({ Employees }) {
     const employees = [
         {
             id: "EMP001",
@@ -45,6 +46,7 @@ function Employees() {
             </tr>
         )
     }
+    const navigate = useNavigate();
     return (<>
         <div className="employees-page">
             <div className="employees-header">
@@ -55,7 +57,10 @@ function Employees() {
                 <div className="directory-top">
                     <h1 className="directory-head">Employee Directory</h1>
                     <p className="directory-para">View and manage all your employees</p>
-                    <button className="add-employee-btn">
+                    <button
+                        className="add-employee-btn"
+                        onClick={() => navigate("/add-employee")}
+                    >
                         + Add Employee
                     </button>
                     <div className="employee-search">
