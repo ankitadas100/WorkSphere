@@ -43,13 +43,18 @@ function AddEmployee({ setEmployees}) {
                         placeholder="Enter employee ID"
                         value={employee.id}
                         onChange={(e) =>
-                            setEmployees({ ...employee, id: e.target.value })
+                            setEmployee({ ...employee, id: e.target.value })
                         }
                     />
                 </div>
                 <div className="form-group">
                     <label>Full  Name </label>
-                    <input type="text" placeholder="enter employee name " />
+                    <input type="text" 
+                    placeholder="enter employee name " 
+                    value={employee.name}
+                    onChange={(e) =>{
+                        setEmployee({...employee,name:e.target.value})
+                    }}/>
                 </div>
                 <div className="form-group">
                     <label>Department</label>
