@@ -1,18 +1,28 @@
 import "./AddEmployee.css"
 import { useState } from "react";
-function AddEmployee() {
-    const [Employee, setEmployee] = useState({
+function AddEmployee({ setEmployees}) {
+    const [employee, setEmployee] = useState({
         id: " ",
         name: " ",
         email: " ",
-        Department: " ",
+        department: " ",
         status: "Active"
     })
     const handleSubmit = (e) => {
         e.preventDefault();
-        console.log("New Employee:", employee);
+         if (!employee.id || !employee.name || !employee.department || !employee.email) {
+        alert("Please fill in all fields!");
+        return;
+    }
+     setEmployees((prevEmployees) => [
+        ...prevEmployees,
+        employee
+    ]);
 
-        alert("Employee added successfully!");
+    alert("Employee added successfully!");
+        // console.log("New Employee:", employee);
+
+        // alert("Employee added successfully!");
         setEmployee({
             id: "",
             name: "",
@@ -31,9 +41,9 @@ function AddEmployee() {
                     <input
                         type="text"
                         placeholder="Enter employee ID"
-                        value={Employee.id}
+                        value={employee.id}
                         onChange={(e) =>
-                            setEmployee({ ...Employeemployee, id: e.target.value })
+                            setEmployees({ ...employee, id: e.target.value })
                         }
                     />
                 </div>
