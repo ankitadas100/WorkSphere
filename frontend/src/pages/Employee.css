@@ -2,3 +2,9 @@
     margin:0px;
     padding:0px;
 }
+.employee-details-page{
+     padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e5eaf1;
+}
