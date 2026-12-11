@@ -87,18 +87,20 @@ function Employees({ employees }) {
 
                                         <td>
                                             <span
-                                                className={`employee-status ${
-                                                    employee.status === "Active"
+                                                className={`employee-status ${employee.status === "Active"
                                                         ? "status-active"
                                                         : "status-leave"
-                                                }`}
+                                                    }`}
                                             >
                                                 {employee.status}
                                             </span>
                                         </td>
 
                                         <td>
-                                            <button className="view-btn">
+                                            <button
+                                                className="view-btn"
+                                                onClick={() => navigate(`/employee-details/${employee.id}`)}
+                                            >
                                                 View
                                             </button>
                                         </td>
