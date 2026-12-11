@@ -69,7 +69,7 @@ function App() {
             />
             <Route
               path="/employee-details/:id"
-              element={<EmployeeDetails />}
+              element={<EmployeeDetails employees={employees} />}
             />
           </Routes>
         </main>
