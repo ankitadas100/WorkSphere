@@ -1,16 +1,18 @@
 import "./AddEmployee.css"
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 function AddEmployee({ setEmployees }) {
+    const navigate = useNavigate();
     const [employee, setEmployee] = useState({
-        id: " ",
-        name: " ",
-        email: " ",
-        department: " ",
+        id: "",
+        name: "",
+        email: "",
+        department: "",
         status: "Active"
     })
     const handleSubmit = (e) => {
         e.preventDefault();
-        if (!employee.id || !employee.name || !employee.department || !employee.email) {
+        if (!employee.id.trim() || !employee.name.trim() || !employee.department.trim() || !employee.email.trim()) {
             alert("Please fill in all fields!");
             return;
         }
@@ -30,6 +32,7 @@ function AddEmployee({ setEmployees }) {
             email: "",
             status: "Active"
         });
+        navigate("/employees");
     }
     return (<>
         <div className="add-employee-page">
@@ -75,15 +78,17 @@ function AddEmployee({ setEmployees }) {
                         }} />
                 </div>
                 <div className="form-group">
-                    <label> status</label>
-                    <select>
+                    <label>Status</label>
+
+                    <select
+                        value={employee.status}
+                        onChange={(e) =>
+                            setEmployee({ ...employee, status: e.target.value })
+                        }
+                    >
                         <option value="Active">Active</option>
                         <option value="On Leave">On Leave</option>
                     </select>
-                    value={employee.status}
-                    onChange={(e) =>
-                        setEmployee({ ...employee, status: e.target.value })
-                    }
                 </div>
                 <button type="submit" className="save-employee-btn">
                     Save Employee
