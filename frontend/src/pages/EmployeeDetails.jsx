@@ -21,6 +21,8 @@ return(<>
      <p className="employee-details-para">View complete information about an employee.</p>
      <div className="employee-infoormation">
         <h2 className="employee name">{employee.name}</h2>
+        <p><strong>Employee ID:</strong> {employee.id}</p>
+           <p><strong>Email:</strong> {employee.email}</p>
      </div>
 </div>
 
