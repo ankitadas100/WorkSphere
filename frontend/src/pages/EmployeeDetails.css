@@ -46,3 +46,14 @@
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
     max-width: 650px;
 }
+.employee-info h2 {
+    color: #17243a;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.employee-info p {
+    color: #475569;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
