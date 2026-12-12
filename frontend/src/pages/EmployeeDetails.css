@@ -25,3 +25,16 @@
     font-size: 26px;
     margin-bottom: 8px;
 }
+.employee-details-button{
+    background: #17243a;
+    color: #ffffff;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+.employee-details-page button:hover {
+    background: #3b82f6;
+}
