@@ -24,6 +24,7 @@ return(<>
         <p><strong>Employee ID:</strong> {employee.id}</p>
            <p><strong>Email:</strong> {employee.email}</p>
             <p><strong>Department:</strong> {employee.department}</p>
+             <p><strong>Status:</strong> {employee.status}</p>
      </div>
 </div>
 
