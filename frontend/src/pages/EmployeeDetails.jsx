@@ -19,7 +19,11 @@ return(<>
 <div className="employee-details-page">
     <h1 className="employee-details-header">Employee Deatils</h1>
      <p className="employee-details-para">View complete information about an employee.</p>
+     <div className="employee-infoormation">
+        <h2 className="employee name">{employee.name}</h2>
+     </div>
 </div>
+
 </>)
 }
 export default EmployeeDetails;
