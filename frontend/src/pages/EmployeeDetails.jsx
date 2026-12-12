@@ -26,6 +26,9 @@ return(<>
             <p><strong>Department:</strong> {employee.department}</p>
              <p><strong>Status:</strong> {employee.status}</p>
      </div>
+      <button onClick={() => navigate("/employees")}>
+                Back to Employees
+            </button>
 </div>
 
 </>)
