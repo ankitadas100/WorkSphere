@@ -4,7 +4,7 @@ import { useParams, useNavigate } from "react-router-dom";
 function EmployeeDetails({ employees }) {
     const { id } = useParams();
     const navigate = useNavigate();
-    const employee = employees.find((emp) => { emp.id === id })
+   const employee = employees.find((emp) => emp.id === id);
     if (!employee) {
         return (<>
             <div className="employee-details-page">
