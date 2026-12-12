@@ -23,6 +23,7 @@ return(<>
         <h2 className="employee name">{employee.name}</h2>
         <p><strong>Employee ID:</strong> {employee.id}</p>
            <p><strong>Email:</strong> {employee.email}</p>
+            <p><strong>Department:</strong> {employee.department}</p>
      </div>
 </div>
 
