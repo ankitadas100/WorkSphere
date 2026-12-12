@@ -1,5 +1,20 @@
+import { TbAirConditioning } from "react-icons/tb";
 import "./EmployeeDetails.css"
-function EmployeeDetails(){
+import { useParams, useNavigate } from "react-router-dom";
+function EmployeeDetails({employees}){
+    const{id}=useParams();
+    const navigate=useNavigate();
+    const employee=employees.find((emp)=>{emp.id===id})
+    if(!employee){
+        return(<>
+        <div className="employee-details-page">
+            <h1 className="employee-details-h1">Employee Not found</h1>
+               <button  className=" employee-details-button" onClick={() => navigate("/employees")}>
+                    Back to Employees
+                </button>
+        </div>
+        </>)
+    }
 return(<>
 <div className="employee-details-page">
     <h1 className="employee-details-header">Employee Deatils</h1>
