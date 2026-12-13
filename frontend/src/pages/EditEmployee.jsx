@@ -54,6 +54,13 @@ function EditEmployee({ employees, setEmployees }) {
                 value={updatedEmployee.email}
                 onChange={handleChange}
                 />
+                <label>Deapatment</label>
+                <input 
+                type="text"
+                placeholder="enter your Department"
+                value={updatedEmployee.Department}
+                onChange={handleChange}
+                />
 
             </form>
         </div>
