@@ -7,18 +7,30 @@ function EditEmployee({ employees, setEmployees }) {
     const employee = employees.find((emp) => emp.id === id)
     const [updatedEmployee, setUpdatedEmployee] = useState(employee);
     const handleChange = (e) => {
-        const{name,value}=e.target
-         setUpdatedEmployee({
-        ...updatedEmployee,
-        [name]: value
-         })
+        const { name, value } = e.target
+        setUpdatedEmployee({
+            ...updatedEmployee,
+            [name]: value
+        })
+    }
+    const handleSubmit = (e) => {
+        e.preventDefault();
+          setEmployees((prevEmployees) =>
+        prevEmployees.map((emp) =>
+            emp.id === id ? updatedEmployee : emp
+        )
+    );
+
+    alert("Employee updated successfully!");
+
+    navigate(`/employee-details/${id}`);
     }
 
     return (<>
         <div className="edit-employee-page">
             <div className="edit-employee-heading">Edit Employee</div>
             <p className="edit-employee-para">Update employee information below.</p>
-            <form className="edit-employee-form" >
+            <form className="edit-employee-form" onChange={handleChange} >
                 <label>Employee Id</label>
 
             </form>
