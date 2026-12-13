@@ -4,9 +4,16 @@ import { useParams, useNavigate } from "react-router-dom";
 function EditEmployee({ employees, setEmployees }) {
     const { id } = useParams();
     const navigate = useNavigate();
-    const employee=employees.find((emp)=>emp.id===id)
-    const [updatedEmployee, SetupdatedEmployee] = useState("");
-    
+    const employee = employees.find((emp) => emp.id === id)
+    const [updatedEmployee, setUpdatedEmployee] = useState(employee);
+    const handleChange = (e) => {
+        const{name,value}=e.target
+         setUpdatedEmployee({
+        ...updatedEmployee,
+        [name]: value
+         })
+    }
+
     return (<>
         <div className="edit-employee-page">
             <div className="edit-employee-heading">Edit Employee</div>
