@@ -4,7 +4,7 @@ import { useParams, useNavigate } from "react-router-dom";
 function EmployeeDetails({ employees }) {
     const { id } = useParams();
     const navigate = useNavigate();
-   const employee = employees.find((emp) => emp.id === id);
+    const employee = employees.find((emp) => emp.id === id);
     if (!employee) {
         return (<>
             <div className="employee-details-page">
@@ -26,9 +26,21 @@ function EmployeeDetails({ employees }) {
                 <p><strong>Department:</strong> {employee.department}</p>
                 <p><strong>Status:</strong> {employee.status}</p>
             </div>
-            <button onClick={() => navigate("/employees")}>
-                Back to Employees
-            </button>
+            <div className="employee-details-actions">
+                <button
+                    className="edit-employee-btn"
+                    onClick={() => navigate(`/edit-employee/${employee.id}`)}
+                >
+                    Edit Employee
+                </button>
+
+                <button
+                    className="employee-details-button"
+                    onClick={() => navigate("/employees")}
+                >
+                    Back to Employees
+                </button>
+            </div>
         </div>
 
     </>)
