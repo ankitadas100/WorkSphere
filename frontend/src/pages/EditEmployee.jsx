@@ -15,15 +15,15 @@ function EditEmployee({ employees, setEmployees }) {
     }
     const handleSubmit = (e) => {
         e.preventDefault();
-          setEmployees((prevEmployees) =>
-        prevEmployees.map((emp) =>
-            emp.id === id ? updatedEmployee : emp
-        )
-    );
+        setEmployees((prevEmployees) =>
+            prevEmployees.map((emp) =>
+                emp.id === id ? updatedEmployee : emp
+            )
+        );
 
-    alert("Employee updated successfully!");
+        alert("Employee updated successfully!");
 
-    navigate(`/employee-details/${id}`);
+        navigate(`/employee-details/${id}`);
     }
 
     return (<>
@@ -32,6 +32,13 @@ function EditEmployee({ employees, setEmployees }) {
             <p className="edit-employee-para">Update employee information below.</p>
             <form className="edit-employee-form" onChange={handleChange} >
                 <label>Employee Id</label>
+                <input 
+                placeholder="enter employee id"
+                type="text"
+                name="id"
+                value={updatedEmployee.id}
+                disabled
+                />
 
             </form>
         </div>
