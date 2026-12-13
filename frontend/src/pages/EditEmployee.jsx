@@ -30,7 +30,7 @@ function EditEmployee({ employees, setEmployees }) {
         <div className="edit-employee-page">
             <div className="edit-employee-heading">Edit Employee</div>
             <p className="edit-employee-para">Update employee information below.</p>
-            <form className="edit-employee-form" onChange={handleChange} >
+            <form className="edit-employee-form" onSubmit={handleSubmit} >
                 <label>Employee Id</label>
                 <input 
                 placeholder="enter employee id"
@@ -38,6 +38,14 @@ function EditEmployee({ employees, setEmployees }) {
                 name="id"
                 value={updatedEmployee.id}
                 disabled
+                />
+                <label>Full Name</label>
+                <input 
+                placeholder="enter full name"
+                type="text"
+                name="name"
+                value={updatedEmployee.name}
+                onChange={handleChange}
                 />
 
             </form>
