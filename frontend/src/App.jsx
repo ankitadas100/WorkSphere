@@ -8,6 +8,7 @@ import Dashboard from "./pages/Dashboard";
 import Employees from "./pages/Employees";
 import AddEmployee from "./pages/AddEmployee";
 import EmployeeDetails from "./pages/EmployeeDetails";
+import EditEmployee from "./pages/EditEmployee";
 import "./App.css";
 
 function App() {
@@ -70,6 +71,15 @@ function App() {
             <Route
               path="/employee-details/:id"
               element={<EmployeeDetails employees={employees} />}
+            />
+            <Route
+              path="/edit-employee/:id"
+              element={
+                <EditEmployee
+                  employees={employees}
+                  setEmployees={setEmployees}
+                />
+              }
             />
           </Routes>
         </main>
