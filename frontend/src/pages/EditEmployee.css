@@ -5,3 +5,9 @@
 .edit-employee-page {
     padding: 25px;
 }
+.edit-employee-heading {
+    color: #14532d;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
