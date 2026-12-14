@@ -27,3 +27,8 @@
     flex-direction: column;
     gap: 12px;
 }
+.edit-employee-form label {
+    color: #14532d;
+    font-size: 14px;
+    font-weight: 600;
+}
