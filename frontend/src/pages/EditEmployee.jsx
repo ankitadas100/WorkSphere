@@ -32,35 +32,45 @@ function EditEmployee({ employees, setEmployees }) {
             <p className="edit-employee-para">Update employee information below.</p>
             <form className="edit-employee-form" onSubmit={handleSubmit} >
                 <label>Employee Id</label>
-                <input 
-                placeholder="enter employee id"
-                type="text"
-                name="id"
-                value={updatedEmployee.id}
-                disabled
+                <input
+                    placeholder="enter employee id"
+                    type="text"
+                    name="id"
+                    value={updatedEmployee.id}
+                    disabled
                 />
                 <label>Full Name</label>
-                <input 
-                placeholder="enter full name"
-                type="text"
-                name="name"
-                value={updatedEmployee.name}
-                onChange={handleChange}
+                <input
+                    placeholder="enter full name"
+                    type="text"
+                    name="name"
+                    value={updatedEmployee.name}
+                    onChange={handleChange}
                 />
                 <label>Email</label>
-                <input 
-                type="text"
-                placeholder="enter email"
-                value={updatedEmployee.email}
-                onChange={handleChange}
+                <input
+                    type="text"
+                    placeholder="enter email"
+                    value={updatedEmployee.email}
+                    onChange={handleChange}
                 />
                 <label>Deapatment</label>
-                <input 
-                type="text"
-                placeholder="enter your Department"
-                value={updatedEmployee.Department}
-                onChange={handleChange}
+                <input
+                    type="text"
+                    placeholder="enter your Department"
+                    value={updatedEmployee.Department}
+                    onChange={handleChange}
                 />
+                <label>Status</label>
+
+                <select
+                    name="status"
+                    value={updatedEmployee.status}
+                    onChange={handleChange}
+                >
+                    <option value="Active">Active</option>
+                    <option value="On Leave">On Leave</option>
+                </select>
 
             </form>
         </div>
