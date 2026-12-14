@@ -71,7 +71,9 @@ function EditEmployee({ employees, setEmployees }) {
                     <option value="Active">Active</option>
                     <option value="On Leave">On Leave</option>
                 </select>
-
+                <button type="submit">
+                    Save Changes
+                </button>
             </form>
         </div>
     </>)
