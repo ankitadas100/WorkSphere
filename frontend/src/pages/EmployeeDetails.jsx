@@ -2,24 +2,24 @@
 import { useState } from "react";
 import "./EmployeeDetails.css"
 import { useParams, useNavigate } from "react-router-dom";
-function EmployeeDetails({ employees ,setEmployees }) {
-    
+function EmployeeDetails({ employees, setEmployees }) {
+
     const { id } = useParams();
     const navigate = useNavigate();
     const employee = employees.find((emp) => emp.id === id);
     const handleDelete = () => {
-    const confirmDelete = window.confirm(
-        "Are you sure you want to delete this employee?"
-    );
-     if (confirmDelete) {
-        setEmployees((prevEmployees) =>
-            prevEmployees.filter((emp) => emp.id !== id)
+        const confirmDelete = window.confirm(
+            "Are you sure you want to delete this employee?"
         );
+        if (confirmDelete) {
+            setEmployees((prevEmployees) =>
+                prevEmployees.filter((emp) => emp.id !== id)
+            );
 
-        alert("Employee deleted successfully!");
-        navigate("/employees");
+            alert("Employee deleted successfully!");
+            navigate("/employees");
+        }
     }
-}
     if (!employee) {
         return (<>
             <div className="employee-details-page">
@@ -54,6 +54,12 @@ function EmployeeDetails({ employees ,setEmployees }) {
                     onClick={() => navigate("/employees")}
                 >
                     Back to Employees
+                </button>
+                <button
+                    className="delete-employee-btn"
+                    onClick={handleDelete}
+                >
+                    Delete Employee
                 </button>
             </div>
         </div>
