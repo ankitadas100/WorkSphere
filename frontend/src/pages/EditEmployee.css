@@ -65,3 +65,7 @@
     cursor: pointer;
     transition: 0.3s ease;
 }
+.edit-employee-form button:hover {
+    background: #166534;
+    transform: translateY(-2px);
+}
