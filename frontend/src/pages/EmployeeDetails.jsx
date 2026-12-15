@@ -5,6 +5,11 @@ function EmployeeDetails({ employees }) {
     const { id } = useParams();
     const navigate = useNavigate();
     const employee = employees.find((emp) => emp.id === id);
+    const handleDelete = () => {
+    const confirmDelete = window.confirm(
+        "Are you sure you want to delete this employee?"
+    );
+}
     if (!employee) {
         return (<>
             <div className="employee-details-page">
