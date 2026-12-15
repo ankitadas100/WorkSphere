@@ -70,7 +70,12 @@ function App() {
             />
             <Route
               path="/employee-details/:id"
-              element={<EmployeeDetails employees={employees} />}
+              element={
+                <EmployeeDetails
+                  employees={employees}
+                  setEmployees={setEmployees}
+                />
+              }
             />
             <Route
               path="/edit-employee/:id"
