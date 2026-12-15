@@ -63,6 +63,23 @@
     transform: translateY(-2px);
 }
 .edit-employee-btn{
-      background: #166534;
+      background: #15803d;
+    color: #ffffff;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.edit-employee-btn:hover{
+    background: #166534;
     transform: translateY(-2px);
+}
+.employee-details-actions{
+     display: flex;
+    align-items: center;
+    gap: 20px;
 }
