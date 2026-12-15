@@ -82,17 +82,20 @@
      display: flex;
     align-items: center;
     gap: 20px;
+    
 }
 .delete-employee-btn {
     background: #dc2626;
-    color: #fff;
+    color: #ffffff;
     border: none;
-    padding: 11px 22px;
+    padding: 11px 20px;
     border-radius: 7px;
+    cursor: pointer;
+    margin-top: 20px;
     font-size: 14px;
     font-weight: 600;
-    cursor: pointer;
-    transition: .3s ease;
+    transition: 0.3s ease;
+   
 }
 .delete-employee-btn:hover {
     background: #b91c1c;
