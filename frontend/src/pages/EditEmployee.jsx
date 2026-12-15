@@ -50,6 +50,7 @@ function EditEmployee({ employees, setEmployees }) {
                 <label>Email</label>
                 <input
                     type="text"
+                    name="email"
                     placeholder="enter email"
                     value={updatedEmployee.email}
                     onChange={handleChange}
@@ -57,8 +58,9 @@ function EditEmployee({ employees, setEmployees }) {
                 <label>Deapatment</label>
                 <input
                     type="text"
+                    name="department"
                     placeholder="enter your Department"
-                    value={updatedEmployee.Department}
+                    value={updatedEmployee.department}
                     onChange={handleChange}
                 />
                 <label>Status</label>
