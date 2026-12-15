@@ -49,3 +49,8 @@
     border-color: #16a34a;
     box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
 }
+.edit-employee-form input:disabled {
+    background: #f0fdf4;
+    color: #64748b;
+    cursor: not-allowed;
+}
