@@ -1,7 +1,9 @@
 
+import { useState } from "react";
 import "./EmployeeDetails.css"
 import { useParams, useNavigate } from "react-router-dom";
-function EmployeeDetails({ employees }) {
+function EmployeeDetails({ employees ,setEmployees }) {
+    
     const { id } = useParams();
     const navigate = useNavigate();
     const employee = employees.find((emp) => emp.id === id);
@@ -9,6 +11,14 @@ function EmployeeDetails({ employees }) {
     const confirmDelete = window.confirm(
         "Are you sure you want to delete this employee?"
     );
+     if (confirmDelete) {
+        setEmployees((prevEmployees) =>
+            prevEmployees.filter((emp) => emp.id !== id)
+        );
+
+        alert("Employee deleted successfully!");
+        navigate("/employees");
+    }
 }
     if (!employee) {
         return (<>
