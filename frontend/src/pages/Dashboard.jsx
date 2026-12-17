@@ -9,7 +9,7 @@ import {
   Building2,
   
 } from "lucide-react";
-function Dashboard(){
+function Dashboard({ employees }){
     return(<>
     <div className="dashboard">
         <h1 className="header">Welcome back, Admin!</h1>
