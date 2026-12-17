@@ -33,7 +33,7 @@ function Dashboard({ employees }) {
                 <div className="dashboard-card">
                     <Building2 className="card-icon" />
                     <h3>Departments</h3>
-                    <h2>12</h2>
+                   <h2>{totalDepartments}</h2>
                     <p>Across organization</p>
                 </div>
             </div>
