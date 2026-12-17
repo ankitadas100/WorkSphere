@@ -13,6 +13,9 @@ function Dashboard({ employees }) {
     const totalDepartments = new Set(
         employees.map((emp) => emp.department)
     ).size;
+    const presentToday = employees.filter(
+    (emp) => emp.status === "Active"
+).length;
     return (<>
         <div className="dashboard">
             <h1 className="header">Welcome back, Admin!</h1>
