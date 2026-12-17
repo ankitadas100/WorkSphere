@@ -67,7 +67,10 @@ function App() {
         <main className="page-content">
           <Routes>
 
-            <Route path="/" element={<Dashboard />} />
+            <Route
+              path="/"
+              element={<Dashboard employees={employees} />}
+            />
 
             <Route
               path="/employees"
