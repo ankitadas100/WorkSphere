@@ -18,7 +18,7 @@ function Dashboard({ employees }){
             <div className="dashboard-card">
                   <UserCheck className="card-icon" />
                  <h3>Total Employees</h3>
-                    <h2>248</h2>
+                    {employees.length}
                     <p>+12 this month</p>
             </div>
             <div className="dashboard-card">
