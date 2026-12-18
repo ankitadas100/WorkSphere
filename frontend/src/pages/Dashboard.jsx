@@ -41,7 +41,7 @@ function Dashboard({ employees }) {
                 </div>
             </div>
             <EmployeeCharts />
-            <RecentEmployees />
+           <RecentEmployees employees={employees} />
             <QuickActions />
 
         </div>
