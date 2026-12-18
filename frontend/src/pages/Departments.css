@@ -5,3 +5,9 @@
 .departments-page {
     padding: 25px;
 }
+.departments-heading {
+    color: #14532d;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
