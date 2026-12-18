@@ -41,7 +41,7 @@ function RecentEmployees({ employees }) {
                     </tr>
                 </thead>
                   <tbody>
-        {employees.map((employee) => (
+        {recentEmployees.map((employee) => (
             <tr key={employee.id}>
                 <td>{employee.id}</td>
                 <td>{employee.name}</td>
