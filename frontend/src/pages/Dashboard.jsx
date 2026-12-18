@@ -30,7 +30,7 @@ function Dashboard({ employees }) {
                 <div className="dashboard-card">
                     < CalendarDays className="card-icon" />
                     <h3>present Today</h3>
-                    <h2>18</h2>
+                   <h2>{presentToday}</h2>
                     <p>Currently on leave</p>
                 </div>
                 <div className="dashboard-card">
