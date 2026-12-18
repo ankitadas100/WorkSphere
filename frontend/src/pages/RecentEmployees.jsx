@@ -1,5 +1,5 @@
 import "./RecentEmployees.css"
-function RecentEmployees() {
+function RecentEmployees({ employees }) {
     const employees = [
         {
             id: "EMP001",
