@@ -1,5 +1,6 @@
 import "./RecentEmployees.css"
 function RecentEmployees({ employees }) {
+    const recentEmployees = [...employees].reverse();
     // const employees = [
     //     {
     //         id: "EMP001",
