@@ -1,4 +1,4 @@
-import "./Department.css"
+import "./Departments.css"
 function Department(){
 return(<>
 <div className="departments-page">
