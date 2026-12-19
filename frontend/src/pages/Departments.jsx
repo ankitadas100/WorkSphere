@@ -1,4 +1,5 @@
 import "./Departments.css"
+import { useState } from "react";
 function Department(){
     const [departments, setDepartments] = useState([
          {
