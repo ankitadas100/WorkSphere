@@ -7,6 +7,12 @@ function Department(){
         manager: "Rahul Sharma",
         employees: 25
     },
+     {
+        id: 2,
+        name: "HR",
+        manager: "Priya Das",
+        employees: 10
+    },
     ])
 return(<>
 <div className="departments-page">
