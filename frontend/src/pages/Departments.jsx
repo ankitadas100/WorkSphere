@@ -41,6 +41,8 @@ return(<>
                 <tr>
                     <th>Departments Name</th>
                     <th> Manager</th>
+                     <th>Total Employees</th>
+                <th>Actions</th>
                 </tr>
             </thead>
         </table>
