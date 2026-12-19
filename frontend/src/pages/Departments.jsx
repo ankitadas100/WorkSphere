@@ -1,5 +1,6 @@
 import "./Departments.css"
 function Department(){
+    const [departments, setDepartments] = useState([])
 return(<>
 <div className="departments-page">
     <h1 className="departments-heading">
