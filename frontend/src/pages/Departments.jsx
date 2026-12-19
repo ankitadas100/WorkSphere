@@ -36,7 +36,14 @@ return(<>
                 Manage your organization's departments.
     </p>
     <div className="departments-table-container">
-        
+        <table className="departments-table">
+            <thead>
+                <tr>
+                    <th>Departments Name</th>
+                    <th> Manager</th>
+                </tr>
+            </thead>
+        </table>
     </div>
 </div>
 </>)
