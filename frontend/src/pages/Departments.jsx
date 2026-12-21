@@ -27,6 +27,7 @@ function Department() {
             employees: 12
         }
     ])
+    const [showForm, setShowForm] = useState(false);
     return (<>
         <div className="departments-page">
             <h1 className="departments-heading">
