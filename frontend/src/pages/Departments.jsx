@@ -46,7 +46,9 @@ return(<>
                 </tr>
             </thead>
             <tbody>
-                
+                 {departments.map((dept) => (  
+                     <td>{dept.name}</td>
+                 ))}
             </tbody>
         </table>
     </div>
