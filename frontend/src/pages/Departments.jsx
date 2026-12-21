@@ -35,6 +35,9 @@ function Department() {
             <p className="departments-description">
                 Manage your organization's departments.
             </p>
+            <button className="add-department-btn">
+                + Add Department
+            </button>
             <div className="departments-table-container">
                 <table className="departments-table">
                     <thead>
