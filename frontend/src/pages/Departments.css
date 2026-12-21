@@ -34,3 +34,8 @@
     text-align: left;
     border-bottom: 1px solid #e2e8f0;
 }
+.departments-table th {
+    color: #475569;
+    background: #f8fafc;
+    font-size: 14px;
+}
