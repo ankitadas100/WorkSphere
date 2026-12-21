@@ -42,6 +42,11 @@ function Department() {
             >
                 + Add Department
             </button>
+            {showForm && (
+                <div className="department-form">
+                    <h2>Add New Department</h2>
+                </div>
+            )}
             <div className="departments-table-container">
                 <table className="departments-table">
                     <thead>
