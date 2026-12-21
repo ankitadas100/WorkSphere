@@ -50,6 +50,7 @@ return(<>
                     <tr key={dept.id}>
                      <td>{dept.name}</td>
                    <td>{dept.manager}</td>
+                    <td>{dept.employees}</td>
                    </tr>
                  ))}
             </tbody>
