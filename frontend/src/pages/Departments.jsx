@@ -36,7 +36,10 @@ function Department() {
             <p className="departments-description">
                 Manage your organization's departments.
             </p>
-            <button className="add-department-btn">
+            <button
+                className="add-department-btn"
+                onClick={() => setShowForm(true)}
+            >
                 + Add Department
             </button>
             <div className="departments-table-container">
