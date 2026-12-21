@@ -47,7 +47,10 @@ return(<>
             </thead>
             <tbody>
                  {departments.map((dept) => (  
+                    <tr key={dept.id}>
                      <td>{dept.name}</td>
+                   <td>{dept.manager}</td>
+                   </tr>
                  ))}
             </tbody>
         </table>
