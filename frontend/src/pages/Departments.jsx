@@ -1,62 +1,66 @@
 import "./Departments.css"
 import { useState } from "react";
-function Department(){
+function Department() {
     const [departments, setDepartments] = useState([
-         {
-        id: 1,
-        name: "IT",
-        manager: "Rahul Sharma",
-        employees: 25
-    },
-     {
-        id: 2,
-        name: "HR",
-        manager: "Priya Das",
-        employees: 10
-    },
-     {
-        id: 3,
-        name: "Finance",
-        manager: "Arjun Roy",
-        employees: 15
-    },
-     {
-        id: 4,
-        name: "Marketing",
-        manager: "Sneha Paul",
-        employees: 12
-    }
+        {
+            id: 1,
+            name: "IT",
+            manager: "Rahul Sharma",
+            employees: 25
+        },
+        {
+            id: 2,
+            name: "HR",
+            manager: "Priya Das",
+            employees: 10
+        },
+        {
+            id: 3,
+            name: "Finance",
+            manager: "Arjun Roy",
+            employees: 15
+        },
+        {
+            id: 4,
+            name: "Marketing",
+            manager: "Sneha Paul",
+            employees: 12
+        }
     ])
-return(<>
-<div className="departments-page">
-    <h1 className="departments-heading">
-        Department Management
-    </h1>
-     <p className="departments-description">
+    return (<>
+        <div className="departments-page">
+            <h1 className="departments-heading">
+                Department Management
+            </h1>
+            <p className="departments-description">
                 Manage your organization's departments.
-    </p>
-    <div className="departments-table-container">
-        <table className="departments-table">
-            <thead>
-                <tr>
-                    <th>Departments Name</th>
-                    <th> Manager</th>
-                     <th>Total Employees</th>
-                <th>Actions</th>
-                </tr>
-            </thead>
-            <tbody>
-                 {departments.map((dept) => (  
-                    <tr key={dept.id}>
-                     <td>{dept.name}</td>
-                   <td>{dept.manager}</td>
-                    <td>{dept.employees}</td>
-                   </tr>
-                 ))}
-            </tbody>
-        </table>
-    </div>
-</div>
-</>)
+            </p>
+            <div className="departments-table-container">
+                <table className="departments-table">
+                    <thead>
+                        <tr>
+                            <th>Departments Name</th>
+                            <th> Manager</th>
+                            <th>Total Employees</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {departments.map((dept) => (
+                            <tr key={dept.id}>
+                                <td>{dept.name}</td>
+                                <td>{dept.manager}</td>
+                                <td>{dept.employees}</td>
+                                <td>
+                                    <button>Edit</button>
+                                    <button>Delete</button>
+                                </td>
+                            </tr>
+                        ))}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </>)
 }
 export default Department;
