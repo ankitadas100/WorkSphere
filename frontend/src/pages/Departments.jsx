@@ -60,6 +60,9 @@ function Department() {
                     </div>
                     <div className="dep-form-group">
                         <label>Total Employees</label>
+                        <input type="number"
+                        placeholder="enter total employees number"
+                        />
                     </div>
                 </div>
             )}
