@@ -53,7 +53,7 @@ function Department() {
                         />
                     </div>
                     <div className="dep-form-group">
-                        <label></label>
+                        <label>Department Manager</label>
                     </div>
                 </div>
             )}
