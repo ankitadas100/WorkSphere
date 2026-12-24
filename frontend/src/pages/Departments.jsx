@@ -52,6 +52,9 @@ function Department() {
                         placeholder="enter your department name"
                         />
                     </div>
+                    <div className="dep-form-group">
+                        <label></label>
+                    </div>
                 </div>
             )}
             <div className="departments-table-container">
