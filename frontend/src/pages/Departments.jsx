@@ -47,6 +47,10 @@ function Department() {
                     <h2>Add New Department</h2>
                     <div className="dep-form-group">
                         <label>Department Name</label>
+                        <input 
+                        type="text"
+                        placeholder="enter your department name"
+                        />
                     </div>
                 </div>
             )}
