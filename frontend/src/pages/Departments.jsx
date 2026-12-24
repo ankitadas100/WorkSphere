@@ -54,6 +54,9 @@ function Department() {
                     </div>
                     <div className="dep-form-group">
                         <label>Department Manager</label>
+                        <input type="text"
+                        placeholder="enter your manager name"
+                        />
                     </div>
                 </div>
             )}
