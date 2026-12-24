@@ -59,7 +59,7 @@ function Department() {
                         />
                     </div>
                     <div className="dep-form-group">
-                        
+                        <label>Total Employees</label>
                     </div>
                 </div>
             )}
