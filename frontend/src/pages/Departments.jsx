@@ -65,7 +65,7 @@ function Department() {
                                 <td>{dept.employees}</td>
                                 <td>
                                     <button className="edit-btn">Edit</button>
-                                    <button className="delete-btn">Del</button>
+                                    <button className="delete-btn">Delete</button>
                                 </td>
                             </tr>
                         ))}
