@@ -45,6 +45,9 @@ function Department() {
             {showForm && (
                 <div className="department-form">
                     <h2>Add New Department</h2>
+                    <div className="dep-form-group">
+                        <label>Department Name</label>
+                    </div>
                 </div>
             )}
             <div className="departments-table-container">
