@@ -47,25 +47,32 @@ function Department() {
                     <h2>Add New Department</h2>
                     <div className="dep-form-group">
                         <label>Department Name</label>
-                        <input 
-                        type="text"
-                        placeholder="enter your department name"
+                        <input
+                            type="text"
+                            placeholder="enter your department name"
                         />
                     </div>
                     <div className="dep-form-group">
                         <label>Department Manager</label>
                         <input type="text"
-                        placeholder="enter your manager name"
+                            placeholder="enter your manager name"
                         />
                     </div>
                     <div className="dep-form-group">
                         <label>Total Employees</label>
                         <input type="number"
-                        placeholder="enter total employees number"
+                            placeholder="enter total employees number"
                         />
                     </div>
                     <div className="form-actions">
-                        <button  type="button"className="save-btn">save Department</button>
+                        <button type="button" className="save-btn">save Department</button>
+                        <button
+                            type="button"
+                            className="cancel-btn"
+                            onClick={() => setShowForm(false)}
+                        >
+                            Cancel
+                        </button>
                     </div>
                 </div>
             )}
