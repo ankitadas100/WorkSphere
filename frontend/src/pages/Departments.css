@@ -116,3 +116,6 @@
     border-radius: 6px;
     outline: none;
 }
+.form-group input:focus {
+    border-color: #14532d;
+}
