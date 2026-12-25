@@ -99,3 +99,8 @@
     color: #14532d;
     margin-bottom: 20px;
 }
+.dep-form-group{
+     display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
