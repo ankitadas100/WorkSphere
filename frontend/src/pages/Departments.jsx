@@ -65,7 +65,7 @@ function Department() {
                         />
                     </div>
                     <div className="form-actions">
-                        <button  type="button"className="save-btn"></button>
+                        <button  type="button"className="save-btn">save Department</button>
                     </div>
                 </div>
             )}
