@@ -110,3 +110,9 @@
     margin-bottom: 7px;
     color: #334155;
 }
+.form-group input {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+}
