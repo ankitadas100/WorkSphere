@@ -64,6 +64,9 @@ function Department() {
                         placeholder="enter total employees number"
                         />
                     </div>
+                    <div className="form-actions">
+                        <button  type="button"className="save-btn"></button>
+                    </div>
                 </div>
             )}
             <div className="departments-table-container">
