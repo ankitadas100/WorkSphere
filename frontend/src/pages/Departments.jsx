@@ -70,7 +70,10 @@ function Department() {
                             placeholder="enter your manager name"
                             value={newDepartment.manager}
                             onChange={(e)=>{
-                                
+                                setNewDepartment({
+                                    ...newDepartment,
+                                    
+                                })
                             }}
                         />
                     </div>
