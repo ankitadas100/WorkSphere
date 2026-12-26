@@ -72,7 +72,7 @@ function Department() {
                             onChange={(e)=>{
                                 setNewDepartment({
                                     ...newDepartment,
-                                    
+                                    manager:e.target.value
                                 })
                             }}
                         />
