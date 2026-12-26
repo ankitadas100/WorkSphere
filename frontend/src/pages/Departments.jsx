@@ -56,6 +56,9 @@ function Department() {
                             type="text"
                             placeholder="enter your department name"
                             value={newDepartment.name}
+                            onChange={(e)=>{
+                                
+                            }}
                         />
                     </div>
                     <div className="dep-form-group">
