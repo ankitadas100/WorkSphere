@@ -28,6 +28,11 @@ function Department() {
         }
     ])
     const [showForm, setShowForm] = useState(false);
+    const [newDepartment, setNewDepartment] = useState({
+    name: "",
+    manager: "",
+    employees: ""
+});
     return (<>
         <div className="departments-page">
             <h1 className="departments-heading">
