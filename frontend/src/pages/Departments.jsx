@@ -55,6 +55,7 @@ function Department() {
                         <input
                             type="text"
                             placeholder="enter your department name"
+                            value={newDepartment.name}
                         />
                     </div>
                     <div className="dep-form-group">
