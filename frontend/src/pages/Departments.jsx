@@ -57,7 +57,9 @@ function Department() {
                             placeholder="enter your department name"
                             value={newDepartment.name}
                             onChange={(e)=>{
-                                
+                                setNewDepartment({
+                                    ...newDepartment,
+                                })
                             }}
                         />
                     </div>
