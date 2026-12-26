@@ -59,6 +59,7 @@ function Department() {
                             onChange={(e)=>{
                                 setNewDepartment({
                                     ...newDepartment,
+                                    name:e.target.value
                                 })
                             }}
                         />
