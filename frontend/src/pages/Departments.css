@@ -132,3 +132,7 @@
     cursor: pointer;
     font-weight: 600;
 }
+.save-btn {
+    background: #14532d;
+    color: white;
+}
