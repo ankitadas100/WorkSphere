@@ -33,17 +33,19 @@ function Department() {
         manager: "",
         employees: ""
     });
-    const handleAddDepartment =()=>{
-        const department={
-            id:Date.now(),
-            name:newDepartment.name,
-            manager:newDepartment.manager,
-             employees: Number(newDepartment.employees)
+    const handleAddDepartment = () => {
+        const department = {
+            id: Date.now(),
+            name: newDepartment.name,
+            manager: newDepartment.manager,
+            employees: Number(newDepartment.employees)
         }
-          setDepartments([...departments, department]);
-              setNewDepartment({
-                name:""
-              })
+        setDepartments([...departments, department]);
+        setNewDepartment({
+            name: "",
+            manager: "",
+            employees: ""
+        })
     }
     return (<>
         <div className="departments-page">
