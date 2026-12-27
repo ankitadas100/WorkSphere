@@ -38,6 +38,7 @@ function Department() {
             id:Date.now(),
             name:newDepartment.name,
             manager:newDepartment.manager,
+             employees: Number(newDepartment.employees)
         }
     }
     return (<>
