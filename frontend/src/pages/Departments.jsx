@@ -42,6 +42,7 @@ function Department() {
         }
           setDepartments([...departments, department]);
               setNewDepartment({
+                name:""
               })
     }
     return (<>
