@@ -34,7 +34,9 @@ function Department() {
         employees: ""
     });
     const handleAddDepartment =()=>{
-        
+        const department={
+            
+        }
     }
     return (<>
         <div className="departments-page">
