@@ -35,7 +35,7 @@ function Department() {
     });
     const handleAddDepartment =()=>{
         const department={
-            
+            id:Date.now()
         }
     }
     return (<>
