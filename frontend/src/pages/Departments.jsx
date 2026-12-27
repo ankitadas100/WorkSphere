@@ -41,6 +41,8 @@ function Department() {
              employees: Number(newDepartment.employees)
         }
           setDepartments([...departments, department]);
+              setNewDepartment({
+              })
     }
     return (<>
         <div className="departments-page">
