@@ -37,6 +37,7 @@ function Department() {
         const department={
             id:Date.now(),
             name:newDepartment.name,
+            manager:newDepartment.manager,
         }
     }
     return (<>
