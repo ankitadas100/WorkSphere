@@ -33,6 +33,9 @@ function Department() {
         manager: "",
         employees: ""
     });
+    const handleAddDepartment =()=>{
+        
+    }
     return (<>
         <div className="departments-page">
             <h1 className="departments-heading">
