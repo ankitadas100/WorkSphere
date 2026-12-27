@@ -29,10 +29,10 @@ function Department() {
     ])
     const [showForm, setShowForm] = useState(false);
     const [newDepartment, setNewDepartment] = useState({
-    name: "",
-    manager: "",
-    employees: ""
-});
+        name: "",
+        manager: "",
+        employees: ""
+    });
     return (<>
         <div className="departments-page">
             <h1 className="departments-heading">
@@ -56,10 +56,10 @@ function Department() {
                             type="text"
                             placeholder="enter your department name"
                             value={newDepartment.name}
-                            onChange={(e)=>{
+                            onChange={(e) => {
                                 setNewDepartment({
                                     ...newDepartment,
-                                    name:e.target.value
+                                    name: e.target.value
                                 })
                             }}
                         />
@@ -69,18 +69,26 @@ function Department() {
                         <input type="text"
                             placeholder="enter your manager name"
                             value={newDepartment.manager}
-                            onChange={(e)=>{
+                            onChange={(e) => {
                                 setNewDepartment({
                                     ...newDepartment,
-                                    manager:e.target.value
+                                    manager: e.target.value
                                 })
                             }}
                         />
                     </div>
                     <div className="dep-form-group">
                         <label>Total Employees</label>
-                        <input type="number"
-                            placeholder="enter total employees number"
+                        <input
+                            type="number"
+                            placeholder="Enter total employees"
+                            value={newDepartment.employees}
+                            onChange={(e) =>
+                                setNewDepartment({
+                                    ...newDepartment,
+                                    employees: e.target.value
+                                })
+                            }
                         />
                     </div>
                     <div className="form-actions">
