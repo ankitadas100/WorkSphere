@@ -44,8 +44,9 @@ function Department() {
         setNewDepartment({
             name: "",
             manager: "",
-            employees: ""
-        })
+            employees: "",
+        });
+         setShowForm(false);
     }
     return (<>
         <div className="departments-page">
