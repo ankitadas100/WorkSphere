@@ -48,6 +48,9 @@ function Department() {
         });
          setShowForm(false);
     }
+    const handleDeleteDepartment=(id)={
+        
+    }
     return (<>
         <div className="departments-page">
             <h1 className="departments-heading">
