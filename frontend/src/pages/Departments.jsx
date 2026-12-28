@@ -49,7 +49,9 @@ function Department() {
          setShowForm(false);
     }
     const handleDeleteDepartment=(id)=>{
-const confirmDelete=window.confirm()
+const confirmDelete=window.confirm(
+    "Are you Sure to delet this deprtament?"
+)
     }
     return (<>
         <div className="departments-page">
