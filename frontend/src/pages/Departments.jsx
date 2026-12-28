@@ -149,7 +149,9 @@ function Department() {
                                 <td>{dept.employees}</td>
                                 <td>
                                     <button className="edit-btn">Edit</button>
-                                    <button className="delete-btn">Delete</button>
+                                    <button className="delete-btn"
+                                    onClick={() => handleDeleteDepartment(dept.id)}
+                                    >Delete</button>
                                 </td>
                             </tr>
                         ))}
