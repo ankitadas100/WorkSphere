@@ -53,7 +53,9 @@ function Department() {
             "Are you Sure to delet this deprtament?"
         )
         if (confirmDelete){
-            
+            setDepartments(
+
+            );
         }
     }
     return (<>
