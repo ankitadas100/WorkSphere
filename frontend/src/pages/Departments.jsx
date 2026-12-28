@@ -48,8 +48,8 @@ function Department() {
         });
          setShowForm(false);
     }
-    const handleDeleteDepartment=(id)={
-        
+    const handleDeleteDepartment=(id)=>{
+const confirmDelete=window.confirm()
     }
     return (<>
         <div className="departments-page">
