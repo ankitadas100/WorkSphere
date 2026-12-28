@@ -58,6 +58,7 @@ function Department() {
             );
         }
     }
+    const [editingId, setEditingId] = useState(null);
     return (<>
         <div className="departments-page">
             <h1 className="departments-heading">
