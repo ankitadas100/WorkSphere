@@ -52,9 +52,9 @@ function Department() {
         const confirmDelete = window.confirm(
             "Are you Sure to delet this deprtament?"
         )
-        if (confirmDelete){
+        if (confirmDelete) {
             setDepartments(
-
+                departments.filter((dept) => dept.id !== id)
             );
         }
     }
