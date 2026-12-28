@@ -107,7 +107,10 @@ function Department() {
                         />
                     </div>
                     <div className="form-actions">
-                        <button type="button" className="save-btn">save Department</button>
+                        <button type="button"
+                         className="save-btn"
+                         onClick={handleAddDepartment}
+                        >save Department</button>
                         <button
                             type="button"
                             className="cancel-btn"
