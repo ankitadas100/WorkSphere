@@ -46,12 +46,15 @@ function Department() {
             manager: "",
             employees: "",
         });
-         setShowForm(false);
+        setShowForm(false);
     }
-    const handleDeleteDepartment=(id)=>{
-const confirmDelete=window.confirm(
-    "Are you Sure to delet this deprtament?"
-)
+    const handleDeleteDepartment = (id) => {
+        const confirmDelete = window.confirm(
+            "Are you Sure to delet this deprtament?"
+        )
+        if (confirmDelete){
+            
+        }
     }
     return (<>
         <div className="departments-page">
@@ -113,8 +116,8 @@ const confirmDelete=window.confirm(
                     </div>
                     <div className="form-actions">
                         <button type="button"
-                         className="save-btn"
-                         onClick={handleAddDepartment}
+                            className="save-btn"
+                            onClick={handleAddDepartment}
                         >save Department</button>
                         <button
                             type="button"
