@@ -42,7 +42,11 @@ function Department() {
         }
         // setDepartments([...departments, department]);
         if (editingId !== null) {
-             setDepartments()
+             setDepartments(
+                departments.map((dept) =>
+            dept.id === editingId ? department : dept
+        )
+             )
         }
         setNewDepartment({
             name: "",
