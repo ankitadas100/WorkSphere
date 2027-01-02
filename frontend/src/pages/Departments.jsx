@@ -66,6 +66,7 @@ function Department() {
         manager: dept.manager,
         employees: dept.employees
     });
+     setShowForm(true);
 
     }
     return (<>
