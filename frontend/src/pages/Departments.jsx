@@ -61,6 +61,11 @@ function Department() {
     const [editingId, setEditingId] = useState(null);
     const handleEditDepartment=(edit)=>{
         setEditingId(dept.id);
+  setNewDepartment({
+        // name: dept.name,
+        // manager: dept.manager,
+        // employees: dept.employees
+    });
 
     }
     return (<>
