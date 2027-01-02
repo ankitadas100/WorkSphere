@@ -35,7 +35,7 @@ function Department() {
     });
     const handleAddDepartment = () => {
         const department = {
-            id: Date.now(),
+           id: editingId ?? Date.now(),
             name: newDepartment.name,
             manager: newDepartment.manager,
             employees: Number(newDepartment.employees)
