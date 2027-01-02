@@ -41,7 +41,9 @@ function Department() {
             employees: Number(newDepartment.employees)
         }
         // setDepartments([...departments, department]);
-        if (editingId !== null) {}
+        if (editingId !== null) {
+             setDepartments()
+        }
         setNewDepartment({
             name: "",
             manager: "",
