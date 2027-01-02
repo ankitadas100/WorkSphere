@@ -60,7 +60,8 @@ function Department() {
     }
     const [editingId, setEditingId] = useState(null);
     const handleEditDepartment=(edit)=>{
-        
+        setEditingId(dept.id);
+
     }
     return (<>
         <div className="departments-page">
