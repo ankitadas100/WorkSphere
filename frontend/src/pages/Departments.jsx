@@ -62,9 +62,9 @@ function Department() {
     const handleEditDepartment=(edit)=>{
         setEditingId(dept.id);
   setNewDepartment({
-        // name: dept.name,
-        // manager: dept.manager,
-        // employees: dept.employees
+        name: dept.name,
+        manager: dept.manager,
+        employees: dept.employees
     });
 
     }
